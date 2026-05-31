@@ -1,26 +1,107 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #080808; /* Matte Black */
+  --foreground: #f2f2f2;
+  --card: #0d0d0d;
+  --card-foreground: #f2f2f2;
+  --popover: #080808;
+  --popover-foreground: #f2f2f2;
+  --primary: #1a4d3c; /* Deep Forest Green */
+  --primary-foreground: #e5d1a4; /* Champagne Gold text on green */
+  --secondary: #c5a059; /* Champagne Gold */
+  --secondary-foreground: #080808;
+  --muted: #1a1a1a;
+  --muted-foreground: #8a8a8a;
+  --accent: #c5a059; /* Champagne Gold */
+  --accent-foreground: #080808;
+  --destructive: #4d1a1a;
+  --destructive-foreground: #f2f2f2;
+  --border: #1a1a1a;
+  --input: #1a1a1a;
+  --ring: #c5a059;
+  --radius: 0.5rem;
+  --gold: #c5a059;
+  --forest: #1a4d3c;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-forest: var(--forest);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  border-color: var(--border);
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-feature-settings: "rlig" 1, "calt" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #262626;
+}
+
+/* Glow effects */
+.glow-sm {
+  box-shadow: 0 0 15px -5px rgba(197, 160, 89, 0.3);
+}
+
+.glow-md {
+  box-shadow: 0 0 25px -5px rgba(197, 160, 89, 0.4);
+}
+
+.glass {
+  background: rgba(13, 13, 13, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(197, 160, 89, 0.1);
+}
+
+.text-gradient {
+  background: linear-gradient(to bottom right, #f2f2f2, #c5a059);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.bg-gold {
+  background-color: var(--gold);
+}
+
+.border-gold {
+  border-color: var(--gold);
 }
