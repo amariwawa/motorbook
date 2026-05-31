@@ -9,8 +9,7 @@ export function Navbar() {
   const pathname = usePathname();
 
   const navItems = [
-    { label: "Network", href: "/network" },
-    { label: "Telemetry", href: "/telemetry" },
+    { label: "Network", href: "/" },
     { label: "Garage", href: "/fleet" },
   ];
 
@@ -21,7 +20,7 @@ export function Navbar() {
           <div className="w-6 h-6 rounded bg-gold/10 flex items-center justify-center border border-gold/20">
             <Shield className="w-3.5 h-3.5 text-gold" />
           </div>
-          <span className="text-gold">MOTORBOOK</span> <span className="opacity-40 font-normal">OS</span>
+          <span className="text-gold">MOTORBOOK</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-8">

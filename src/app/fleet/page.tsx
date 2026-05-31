@@ -165,7 +165,7 @@ export default function FleetPage() {
         </main>
         
         <footer className="border-t border-white/5 py-4 px-8 flex justify-between items-center text-[8px] uppercase tracking-[0.2em] text-muted-foreground bg-background/50 backdrop-blur-sm">
-          <div>© 2024 MOTORBOOK OS // SECURE PROTOCOL ACTIVE</div>
+          <div>© 2024 MOTORBOOK // SECURE PROTOCOL ACTIVE</div>
           <div className="flex gap-6">
             <button className="hover:text-primary transition-colors">Network</button>
             <button className="hover:text-primary transition-colors">Telemetry API</button>
